@@ -177,6 +177,8 @@ and are not counted as missing.
 | Revenue per minute vs baseline, Revenue by category | Per-minute revenue (late events land in their event-time minute), stacked by category |
 | Revenue by category, Revenue-drop minutes | Range totals and a list of minutes that breached the drop rule |
 
+![Grafana Dashboard](docs/grafana-100rps-trends.png)
+
 To demo the drop detection: `python producer/order_producer.py --rate 500 --duration 420 --drop-after 240 --drop-factor 0.3 --drop-duration 90`.
 
 How the drop rule works (`revenue_trend` in `sql/init.sql`): the baseline averages only minutes with at least 100 orders and
