@@ -13,6 +13,8 @@ producer ──► Kafka (orders, 3 partitions) ──► Spark Structured Strea
                                                        └─► SQL views ──► Grafana (provisioned) / Power BI
 ```
 
+![Real-Time Order Analytics Grafana Dashboard](docs/grafana-1000rps-kpis.png)
+
 ## Measured results
 Single-node Docker Desktop on a laptop: Intel i7-13620H, 16 GB RAM (Docker given 16 CPUs / ~7.6 GB;
 the Spark job itself runs `local[4]`). Synthetic producer, 2-minute runs, ~3% injected duplicates,
