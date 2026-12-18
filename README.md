@@ -164,6 +164,7 @@ and are not counted as missing.
    auto-refresh every 10 s. Start a producer (section 4) and the panels fill in. To look at an earlier run,
    widen the time range (top right); the live KPI tiles always show the last 60 s / 5 min.
 ![Real-Time Order Analytics Grafana Dashboard](docs/grafana-1000rps-kpis.png)
+
 | Panel | What it shows |
 |---|---|
 | Orders / sec | Rows landed in PostgreSQL per second, last 60 s |
