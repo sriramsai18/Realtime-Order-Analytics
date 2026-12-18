@@ -57,6 +57,10 @@ realtime-order-analytics/
 ├── .env.example
 ├── .gitignore
 ├── requirements.txt
+├── docs/
+│   ├── Grafana-1000rps.png
+│   ├── grafana-dashboard.png live Grafana dashboard screenshot
+│   └── powerbi-dashboard.png optional Power BI report screenshot
 ├── producer/
 │   ├── order_producer.py     synthetic orders + injected duplicates / late events
 │   └── replay_producer.py    optional: replay a real CSV with fresh timestamps
